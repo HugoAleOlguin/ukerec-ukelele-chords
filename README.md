@@ -4,6 +4,10 @@ Reconocedor de acordes de ukelele de latencia ultra-baja (<100 ms) basado en Pro
 
 Muestra en tiempo real tanto el **cifrado estándar (C, Am, G7)** como la **notación en Solfeo latino (Do Mayor, La menor, Sol 7ma)**.
 
+<p align="center">
+  <img src="assets/1.png" width="460" alt="UKEREC en consola" />
+</p>
+
 ---
 
 ## 🚀 Inicio Rápido
